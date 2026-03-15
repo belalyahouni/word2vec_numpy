@@ -14,6 +14,8 @@ Implementation of word2vec in pure NumPy (no PyTorch or TensorFlow). I was curio
 ## How to run
 
 ```bash
+python -m venv venv
+source venv/bin/activate
 pip install numpy matplotlib datasets
 python train.py
 ```
